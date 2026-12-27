@@ -1,0 +1,6 @@
+{
+  "name": "TriviaPulse AI - Dynamic Personality Trivia Show",
+  "description": "An electrifying live trivia game show featuring an AI host with dynamic, user-chosen personalities, real-time voice banter via Gemini Live, Search Grounding for fresh verified trivia, and expressive TTS audio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
